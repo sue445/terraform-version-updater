@@ -42,4 +42,4 @@ archives:
         formats: ['zip']
 
 changelog:
-  disable: true
+  use: github-native
