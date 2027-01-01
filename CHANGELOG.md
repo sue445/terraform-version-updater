@@ -1,5 +1,12 @@
 ## Unreleased
-[full changelog](http://github.com/sue445/terraform-version-updater/compare/v1.0.4...main)
+[full changelog](http://github.com/sue445/terraform-version-updater/compare/v1.0.5...main)
+
+## [v1.0.5](https://github.com/sue445/terraform-version-updater/releases/tag/v1.0.5)
+[full changelog](http://github.com/sue445/terraform-version-updater/compare/v1.0.4...v1.0.5)
+
+* [CVE-2026-56852] build(deps): bump golang.org/x/text from 0.36.0 to 0.39.0
+  * https://github.com/sue445/terraform-version-updater/pull/109
+* Update dependencies
 
 ## [v1.0.4](https://github.com/sue445/terraform-version-updater/releases/tag/v1.0.4)
 [full changelog](http://github.com/sue445/terraform-version-updater/compare/v1.0.3...v1.0.4)
